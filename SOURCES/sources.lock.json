@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "flit_core-3.12.0.tar.gz",
+      "gost12": "6b9c7c4f1fa25b15a681df265ba792ad1d5bf0e00123624c214bafa09959179b",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "flit_core-3.12.0.tar.gz",
+      "remote_url": "https://pypi.org/packages/source/f/flit-core/flit_core-3.12.0.tar.gz",
+      "sha256": "18f63100d6f94385c6ed57a72073443e1a71a4acb4339491615d0f16d6ff01b2",
+      "size": 53690,
+      "token": "https://pypi.org/packages/source/f/flit-core/flit_core-3.12.0.tar.gz",
+      "wanted": "flit_core-3.12.0.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-flit-core",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "3.12.0-1",
+    "name": "python3-flit-core",
+    "release": "1",
+    "version": "3.12.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-flit-core.spec",
+    "gost12": "c9222b15492e7c68d9644d6ae5e959f9548a1bfbe803447c95a7afbedaa789f5",
+    "preprocessed_sha256": "258ec8d6f939c891f6d48adc1860535a7dded9c242af5472f304f75774f6ca7b",
+    "sha256": "af27ec263560305400d88d2b03a02c280e6e9f899c312b8b20d387fe14286e35"
+  }
+}

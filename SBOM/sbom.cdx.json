@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/flit-core"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-flit-core",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-flit-core"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.12.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "af27ec263560305400d88d2b03a02c280e6e9f899c312b8b20d387fe14286e35"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "dc26a29d6c8db7b25d65532be5c13df3af555aff7b34998640992d29f5228390"
+        }
+      ],
+      "purl": "pkg:rpm/python3-flit-core@3.12.0-1",
+      "type": "library",
+      "version": "3.12.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "18f63100d6f94385c6ed57a72073443e1a71a4acb4339491615d0f16d6ff01b2"
+        }
+      ],
+      "name": "flit_core-3.12.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://pypi.org/packages/source/f/flit-core/flit_core-3.12.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "flit_core-3.12.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "flit-core",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-flit-core"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-flit-core"
+        }
+      ],
+      "purl": "pkg:pypi/flit-core@3.12.0",
+      "type": "library",
+      "version": "3.12.0"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/flit-core"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-flit-core",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-flit-core"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.12.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "af27ec263560305400d88d2b03a02c280e6e9f899c312b8b20d387fe14286e35"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "dc26a29d6c8db7b25d65532be5c13df3af555aff7b34998640992d29f5228390"
+        }
+      ],
+      "purl": "pkg:rpm/python3-flit-core@3.12.0-1",
+      "type": "library",
+      "version": "3.12.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
